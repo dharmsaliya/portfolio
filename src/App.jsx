@@ -7,7 +7,7 @@ import Engagements from './pages/Engagements';
 
 function App() {
   return (
-    <Router>
+    <Router basename={import.meta.env.BASE_URL}>
       <div className="antialiased selection:bg-blue-100 selection:text-blue-900">
         <Routes>
           <Route path="/" element={<Home />} />
