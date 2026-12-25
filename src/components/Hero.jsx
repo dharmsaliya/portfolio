@@ -42,7 +42,7 @@ const Hero = () => {
               and name it 'profile.jpg', or change the src path below.
             */}
             <img
-              src="/images/profile.jpg"
+              src={`${import.meta.env.BASE_URL}images/profile.jpg`}
               alt="Dharm Saliya"
               className="w-full h-full object-cover"
               onError={(e) => { 

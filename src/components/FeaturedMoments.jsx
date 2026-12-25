@@ -8,19 +8,19 @@ const FeaturedMoments = () => {
       title: "Qualcomm Booth Exhibition",
       event: "AI for All Impact Summit",
       description: "Demonstrating SafeGuard AI and edge hardware integration to industry leaders.",
-      image: "/images/qualcomm.jpg" 
+      image: `${import.meta.env.BASE_URL}images/qualcomm.jpg`
     },
     {
       title: "Chair & Organizer",
       event: "Drobotics Conclave 2026",
       description: "Spearheading a national-level robotics summit and bridging academia with industry.",
-      image: "/images/drobotics.jpeg" 
+      image: `${import.meta.env.BASE_URL}images/drobotics.jpeg`
     },
     {
       title: "Autonomous Drone Navigation",
       event: "e-Yantra Robotics Competition (Top 10 Nationwide)",
       description: "Secured a top 10 national ranking by designing an autonomous ROS2 drone navigation pipeline for indoor environments, implementing sensor fusion for precise localization and validating system stability through real-hardware flight tests.",
-      image: "/images/eyantraa.jpg"
+      image: `${import.meta.env.BASE_URL}images/eyantraa.jpg`
     }
   ];
 
